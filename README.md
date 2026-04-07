@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FullStack Intern Coding Challenge - Implemented Project
 
 This repository contains a complete implementation of the Store Ratings platform.
@@ -106,3 +107,6 @@ Frontend runs on `http://localhost:5173`.
 - Filters supported for admin lists:
   - users: `name`, `email`, `address`, `role`
   - stores: `name`, `email`, `address`
+=======
+# Assignment-fsd
+>>>>>>> b595532eaabc36862fcba6c216bc422ea3d2feae
